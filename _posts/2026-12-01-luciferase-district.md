@@ -8,8 +8,8 @@ gallery:
   - url: /assets/images/luciferase_district/luciferase1.JPG
     image_path: /assets/images/luciferase_district/luciferase1.JPG
     alt: "placeholder image 1"
-  - url: /assets/images/luciferase_district/luciferase2.JPG
-    image_path: /assets/images/luciferase_district/luciferase2.JPG
+  - url: /assets/images/luciferase_district/luciferase2 .JPG
+    image_path: /assets/images/luciferase_district/luciferase2 .JPG
     alt: "placeholder image 2"
   - url: /assets/images/luciferase_district/luciferase3.JPG
     image_path: /assets/images/luciferase_district/luciferase3.JPG
@@ -32,9 +32,6 @@ gallery:
   - url: /assets/images/luciferase_district/luciferase9.JPG
     image_path: /assets/images/luciferase_district/luciferase9.JPG
     alt: "placeholder image 9"
-  - url: /assets/images/luciferase_district/luciferase10.JPG
-    image_path: /assets/images/luciferase_district/luciferase10.JPG
-    alt: "placeholder image 10"
   - url: /assets/images/luciferase_district/luciferase11.JPG
     image_path: /assets/images/luciferase_district/luciferase11.JPG
     alt: "placeholder image 11"
